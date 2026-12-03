@@ -40,7 +40,7 @@ def view_bookings():
   conn = sqlite3.connect("bookings.db")
   data = pd.read_sql_query("SELECT * FROM bookings", conn)
   conn.close()
-  return dat
+  return data
 
 st.title("Train Ticket Booking System")
 st.write("Child: £10 | Adult: £25 | Senior: £15")
