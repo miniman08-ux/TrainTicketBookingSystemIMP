@@ -50,7 +50,7 @@ adult = st.number_input("Adult Tickets", min_value=0, step=1)
 senior = st.number_input("Senior Tickets", min_value=0, step=1)
 total = total_fare(child, adult, senior)
 st.subheader(f"Total Fare: £{total:.2f}")
-  if st.button("Book Tickets"):
+if st.button("Book Tickets"):
   if not name.strip():
       st.error("Please enter your name.")
   elif total == 0:
